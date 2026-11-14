@@ -5,7 +5,7 @@
 - **Endpoint:** `https://thewhitereport.com/mcp.php`
 - **Transport:** Streamable HTTP (stateless JSON-RPC over POST)
 - **Auth:** None — public, read-only, free
-- **Server name / version:** `white-report` v0.1.0
+- **Server name / version:** `white-report` v0.1.2
 - **Info for agents & builders:** https://thewhitereport.com/agents
 
 This repository contains the public listing metadata (`server.json`, `glama.json`) and documentation for the hosted server. The server itself runs at the endpoint above; no local install is required or offered.
