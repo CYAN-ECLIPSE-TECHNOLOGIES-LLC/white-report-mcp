@@ -1,1 +1,10 @@
-{"$schema":"https://glama.ai/mcp/schemas/server.json","maintainers":["cetech-ai"]}
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": [
+    "cetech-ai"
+  ],
+  "name": "The White Report",
+  "description": "The White Report: AI and crypto/finance news, market snapshot, graded calls, Follow That Money.",
+  "license": "MIT",
+  "icon": "icon-512.png"
+}
