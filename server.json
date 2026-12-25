@@ -1,13 +1,13 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "description": "The White Report: AI and crypto/finance news, market snapshot, graded calls, Follow That Money.",
+  "description": "The White Report: the money side of AI and technology — news, graded calls, Follow That Money.",
   "icons": [
     {
       "mimeType": "image/png",
       "sizes": [
-        "1024x1024"
+        "2240x1040"
       ],
-      "src": "https://thewhitereport.com/assets/icon-monogram-w.png"
+      "src": "https://thewhitereport.com/assets/logo-cobrand.png"
     }
   ],
   "name": "io.github.CYAN-ECLIPSE-TECHNOLOGIES-LLC/white-report",

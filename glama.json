@@ -4,7 +4,7 @@
     "cetech-ai"
   ],
   "name": "The White Report",
-  "description": "The White Report: AI and crypto/finance news, market snapshot, graded calls, Follow That Money.",
+  "description": "The White Report: the money side of AI and technology — news, graded calls, Follow That Money.",
   "license": "MIT",
-  "icon": "icon-512.png"
+  "icon": "assets/logo-512.png"
 }
