@@ -1,3 +1,5 @@
+PROPRIETARY — CYAN ECLIPSE TECHNOLOGIES LLC · COMPANY INTELLECTUAL PROPERTY
+
 <img src="assets/logo.png" alt="The White Report" width="440">
 
 # The White Report — MCP Server
@@ -96,3 +98,5 @@ Facts and figures may be quoted with attribution — "The White Report (thewhite
 - RSS: https://thewhitereport.com/feed.xml
 
 Published by Cyan Eclipse Technologies LLC.
+
+© Cyan Eclipse Technologies LLC — Proprietary · Company Intellectual Property
